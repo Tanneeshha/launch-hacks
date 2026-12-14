@@ -89,3 +89,11 @@ bun run dev
 - TypeScript
 - React
 - Tailwind CSS
+
+## Demo
+
+Meet Visualingo now at: https://visualingo-v2.memonnahl4.workers.dev 
+
+## Visuals
+
+
